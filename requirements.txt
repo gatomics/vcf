@@ -1,0 +1,5 @@
+streamlit
+cyvcf2
+pandas
+altair
+reportlab
